@@ -1,0 +1,11 @@
+path: dati/AFO
+train: train/images
+val: val/images
+nc: 5
+names:
+  0: human
+  1: large_obj
+  2: object
+  3: small_obj
+  4: wind_sup_board
+
